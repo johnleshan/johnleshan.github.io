@@ -300,3 +300,7 @@ a { color: inherit; }
   .hero { padding: 40px 18px 32px; }
   .footer { padding: 22px 18px 34px; flex-wrap: wrap; }
 }
+
+.btn.copied { background: var(--mint); border-color: var(--mint); color: #05201a; }
+.mailto-link { color: var(--text); text-decoration: none; }
+.mailto-link:hover { color: var(--cyan); }
