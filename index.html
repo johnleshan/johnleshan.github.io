@@ -28,7 +28,7 @@
       <a href="#evidence">Evidence</a>
       <a href="#stack">Stack</a>
       <a href="#contact">Contact</a>
-      <a class="btn btn-ghost btn-sm nav-cta" href="mailto:johnkoolleshan@gmail.com">Email me</a>
+      <a class="btn btn-ghost btn-sm nav-cta" href="#contact">Contact</a>
     </nav>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
   </header>
@@ -46,7 +46,7 @@
         </p>
         <div class="cta-row">
           <a class="btn btn-primary" href="#work">Selected work</a>
-          <a class="btn btn-ghost" href="mailto:johnkoolleshan@gmail.com">Email me</a>
+          <a class="btn btn-ghost" href="#contact">Contact me</a>
           <a class="btn btn-ghost" href="assets/John-Leshan-CV.pdf" download>Download CV</a>
         </div>
       </div>
@@ -286,14 +286,39 @@
     <section class="section contact" id="contact">
       <div class="reveal">
         <p class="eyebrow">next step</p>
-        <h2 class="contact-line">Have something ambitious in AI, fintech or automation? My inbox is open.</h2>
-        <div class="cta-row">
-          <button class="btn btn-primary" type="button" data-copy="johnkoolleshan@gmail.com">Copy email</button>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/john-leshan-045866352/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn-ghost" href="https://github.com/johnleshan" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn-ghost" href="assets/John-Leshan-CV.pdf" download>Download CV</a>
-        </div>
+        <h2 class="contact-line">Have something ambitious in AI, fintech or automation? Tell me about it.</h2>
+
+        <form class="contact-form" id="contact-form" action="#" novalidate>
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" required autocomplete="name" placeholder="Ada Lovelace">
+            </div>
+            <div class="field">
+              <label for="cf-email">Your email</label>
+              <input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cf-message">What do you want to build or discuss?</label>
+            <textarea id="cf-message" name="message" rows="5" required placeholder="Role, project, timeline — anything concrete helps."></textarea>
+          </div>
+
+          <div class="cta-row">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/john-leshan-045866352/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/johnleshan" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="assets/John-Leshan-CV.pdf" download>Download CV</a>
+          </div>
+
+          <p class="form-status mono" role="status" aria-live="polite"></p>
+        </form>
+
         <p class="contact-meta mono">
+          Prefer email? Write to
           <a class="mailto-link" href="mailto:johnkoolleshan@gmail.com">johnkoolleshan@gmail.com</a>
           · Nairobi time · EAT (UTC+3) · replies within a day
         </p>

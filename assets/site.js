@@ -42,38 +42,55 @@
   }
 
 
-  // Copy email with visible feedback (mailto alone can dead-end when no
-  // mail client is configured, so the address is also shown as text).
-  document.querySelectorAll("[data-copy]").forEach(function (btn) {
-    var original = btn.textContent;
-    btn.addEventListener("click", function () {
-      var value = btn.getAttribute("data-copy");
-      function done() {
-        btn.textContent = "Copied ✓";
-        btn.classList.add("copied");
-        setTimeout(function () {
-          btn.textContent = original;
-          btn.classList.remove("copied");
-        }, 1800);
+  // Contact form — posts to FormSubmit (AJAX), shows inline status.
+  // First-ever submission emails an activation link to the inbox owner;
+  // after it is clicked once, every submission is delivered as mail.
+  var form = document.getElementById("contact-form");
+  if (form) {
+    var statusEl = form.querySelector(".form-status");
+    var submitBtn = form.querySelector("button[type=submit]");
+    var set_status = function (text, ok) {
+      statusEl.textContent = text;
+      statusEl.classList.toggle("ok", Boolean(ok));
+      statusEl.classList.toggle("err", !ok);
+    };
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var botTrap = form.querySelector('[name="_honey"]');
+      if (botTrap && botTrap.value) { return; }
+      var fields = new FormData(form);
+      var data = {};
+      fields.forEach(function (value, key) { data[key] = String(value).trim(); });
+      if (!data.name || !data.email || !data.message) {
+        set_status("All three fields are needed — name, email and message.", false);
+        return;
       }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(value).then(done, function () { fallback(); });
-      } else {
-        fallback();
-      }
-      function fallback() {
-        var temp = document.createElement("textarea");
-        temp.value = value;
-        temp.style.position = "fixed";
-        temp.style.opacity = "0";
-        document.body.appendChild(temp);
-        temp.select();
-        try { document.execCommand("copy"); } catch (e) {}
-        document.body.removeChild(temp);
-        done();
-      }
+      data._subject = "Portfolio: " + data.name;
+      data._template = "table";
+      data._captcha = "false";
+      submitBtn.disabled = true;
+      var original = submitBtn.textContent;
+      submitBtn.textContent = "Sending\u2026";
+      set_status("Sending\u2026", true);
+      fetch("https://formsubmit.co/ajax/johnkoolleshan@gmail.com", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(data)
+      }).then(function (response) { return response.json(); }).then(function (result) {
+        if (result && (result.success === "true" || result.success === true)) {
+          set_status("Message sent \u2014 I\u2019ll get back to you within a day.", true);
+          form.reset();
+        } else {
+          throw new Error("rejected");
+        }
+      }).catch(function () {
+        set_status("Couldn\u2019t send just now \u2014 email me directly at johnkoolleshan@gmail.com.", false);
+      }).finally(function () {
+        submitBtn.disabled = false;
+        submitBtn.textContent = original;
+      });
     });
-  });
+  }
 
   // Footer year
   var year = document.getElementById("year");
