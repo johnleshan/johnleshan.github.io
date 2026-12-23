@@ -1,440 +1,304 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>John Leshan</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <header>
-      <nav id="desktop-nav">
-        <div class="logo">John Leshan</div>
-        <div>
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <button id="theme-toggle" aria-label="Toggle dark mode">
-              <img id="theme-toggle-icon" src="./assets/moon.png" alt="Toggle theme" class="theme-icon" />
-            </button>
-          </ul>
-        </div>
-      </nav>
-      <nav id="hamburger-nav">
-        <div class="logo">John Leshan</div>
-        <div class="hamburger-menu">
-          <div class="hamburger-icon" onclick="toggleMenu()">
-          </div>
-          <div class="menu-links">
-          </div>
-        </div>
-        <button id="theme-toggle-mobile" aria-label="Toggle dark mode">
-          <img id="theme-toggle-icon-mobile" src="./assets/moon.png" alt="Toggle theme" class="theme-icon" />
-        </button>
-      </nav>
-    </header>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile_pic_transparent_bg.png" alt="John Leshan profile picture" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">John Leshan</h1>
-        <p class="section__text__p2">Frontend Developer</p>
-        <div class="btn-container">
-          <a
-            class="btn btn-color-2"
-            onclick="window.open('assets/John Leshan Kool CV SWE.pdf')"
-          >
-            Download CV
-        </a>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/john-leshan-045866352/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/johnleshan'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about_me_boxed_transparent_bg.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>2+ years <br />Frontend Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.Sc. Bachelors of Science Degree in Computer Science</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              With over 2 years of comprehensive experience in the field of software engineering, web development & artificial intelligence, accompanied by a bachelor's degree in computer science. 
-							Proficient in web development, software engineering, AI chatbot development, programming languages, &amp; mobile development (Android). 
-							Demonstrated success in leading impactful projects and providing effective mentorship.
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Bootstrap</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>ReactJs</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MySQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Node JS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Express JS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/Tower Game.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Tower Game</h2>
-            <p class="project-description">
-              A simple game where you build a tower using blocks. The game is built using HTML, CSS, and JavaScript.
-            </br></br><div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/johnleshan/Tower-Building-in-JavaScript-Game'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://johnleshan.github.io/Tower-Building-in-JavaScript-Game'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/Plagiarism Detector.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Plagiarism Detector Using AI</h2>
-            <p class="project-description">
-              A plagiarism detector that uses sentence embeddings to detect plagiarism in text. The project is built using Python and is AI powered to achieve highest accuracy and performance.
-            </br></br><div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/johnleshan/Plagiarism-Detector-Using-Sentence-Transformers'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/johnleshan/Plagiarism-Detector-Using-Sentence-Transformers'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/SwiftChat.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">SwiftChat</h2>
-            <p class="project-description">
-              SwiftChat is a modern, real-time instant messaging application built with Next.js and powered by AI. It provides a seamless and intuitive chatting experience with intelligent features designed to enhance user engagement and focus.
-            </br></br><div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/johnleshan/SwiftChat'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/johnleshan/SwiftChat'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-            <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/news_app.gif"
-                alt="Apex News App"
-                class="project-img-gif"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Apex News App</h2>
-            <p class="project-description">
-              Apex News App is a modern news application that provides users with the latest news articles from various sources. It is built using React and integrates with the News API to fetch real-time news data.
-            </br></br><div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/johnleshan/Apex-News-App'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/johnleshan/Apex-News-App'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="https://forms.gle/UdbWWqvWvZf6KCJh9">johnkoolleshan@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/john-leshan-045866352/">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2024 John Leshan. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-    <!--<script src="script.test.js"></script>-->
-    <!--
-      Only used during testing phase, remove when deploying
-    -->
-    <script src="https://cdn.botpress.cloud/webchat/v3.2/shareable.html?configUrl=https://files.bpcontent.cloud/2025/09/08/20/20250908203315-FYB88UXT.json"></script>
-    <script src="https://mediafiles.botpress.cloud/9e130f9f-71fd-4779-bb00-8faf88a2a572/webchat/config.js" defer></script>
-    <script>
-      // Desktop nav toggle
-      const toggleBtn = document.getElementById('theme-toggle');
-      const toggleIcon = document.getElementById('theme-toggle-icon');
-      const body = document.body;
-      // Mobile nav toggle
-      const toggleBtnMobile = document.getElementById('theme-toggle-mobile');
-      const toggleIconMobile = document.getElementById('theme-toggle-icon-mobile');
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John Leshan — Software Engineer (AI/ML · Full-Stack · Automation)</title>
+  <meta name="description" content="John Leshan is a software engineer in Kenya building AI-powered products, full-stack platforms and automation that turn messy workflows into shipped software.">
+  <meta property="og:title" content="John Leshan — Software Engineer">
+  <meta property="og:description" content="AI products, full-stack platforms and automation that turn messy workflows into shipped software. Evidence over hype.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%230A0F1E"/><circle cx="32" cy="32" r="13" fill="none" stroke="%2322D3EE" stroke-width="3"/><circle cx="32" cy="32" r="4.5" fill="%23818CF8"/></svg>'>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-      function setThemeIcon(isDark, icon) {
-        icon.src = isDark ? './assets/sun.png' : './assets/moon.png';
-        icon.alt = isDark ? 'Light mode' : 'Dark mode';
-      }
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="John Leshan — home">
+      <span class="brand-dot" aria-hidden="true"></span>johnleshan
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-ghost btn-sm nav-cta" href="mailto:johnkoolleshan@gmail.com">Email me</a>
+    </nav>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  </header>
 
-      // Load theme from localStorage
-      const isDark = localStorage.getItem('theme') === 'dark';
-      if (isDark) {
-        body.classList.add('dark-mode');
-      }
-      setThemeIcon(isDark, toggleIcon);
-      setThemeIcon(isDark, toggleIconMobile);
+  <main id="main">
 
-      function toggleTheme(btn, icon, otherBtn, otherIcon) {
-        body.classList.toggle('dark-mode');
-        const nowDark = body.classList.contains('dark-mode');
-        setThemeIcon(nowDark, icon);
-        setThemeIcon(nowDark, otherIcon);
-        localStorage.setItem('theme', nowDark ? 'dark' : 'light');
-      }
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">john leshan · software engineer · kenya · remote-friendly</p>
+        <h1>Building AI products and automation that turn messy workflows into shipped&nbsp;software.</h1>
+        <p class="lead">
+          Full-stack platforms, applied AI/ML and RPA — with the receipts:
+          live products, honest metrics and 1,500+ contributions in the last year.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#work">Selected work</a>
+          <a class="btn btn-ghost" href="mailto:johnkoolleshan@gmail.com">Email me</a>
+          <a class="btn btn-ghost" href="assets/John-Leshan-CV.pdf" download>Download CV</a>
+        </div>
+      </div>
 
-      toggleBtn.addEventListener('click', () => toggleTheme(toggleBtn, toggleIcon, toggleBtnMobile, toggleIconMobile));
-      toggleBtnMobile.addEventListener('click', () => toggleTheme(toggleBtnMobile, toggleIconMobile, toggleBtn, toggleIcon));
-    </script>
-  </body>
+      <div class="hero-portrait reveal" aria-hidden="true">
+        <img src="assets/portrait.png" alt="" width="360" height="360">
+      </div>
+
+      <dl class="stat-strip reveal">
+        <div><dt>contributions, 12&nbsp;mo</dt><dd>1,500+</dd></div>
+        <div><dt>public repos</dt><dd>47</dd></div>
+        <div><dt>languages</dt><dd>25</dd></div>
+        <div><dt>students mentored</dt><dd>100+</dd></div>
+      </dl>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <h2>Selected work</h2>
+        <p class="section-sub">Shipped and verifiable — live links where it runs, source where it's public.</p>
+      </div>
+
+      <div class="work-index">
+        <article class="work-row reveal">
+          <span class="work-year">2026</span>
+          <div class="work-main">
+            <h3>MobiTens</h3>
+            <p>Tele-rehabilitation platform — interactive 3D pain mapping, an evidence-based TENS protocol engine and clinician alerts, bilingual EN/SW.</p>
+            <p class="work-stack">Node.js · Express · PostgreSQL · Socket.IO · Capacitor · Three.js</p>
+          </div>
+          <div class="work-links">
+            <a href="https://www.mobitens.co.ke" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-row reveal">
+          <span class="work-year">2026</span>
+          <div class="work-main">
+            <h3>TrackSimply</h3>
+            <p>AI bookkeeping and business analytics for SMEs — the assistant previews every change before it writes.</p>
+            <p class="work-stack">React · Vite · Supabase · PostgreSQL · Vercel</p>
+          </div>
+          <div class="work-links">
+            <a href="https://track-simply.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/johnleshan/TrackSimply" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-row reveal">
+          <span class="work-year">2026</span>
+          <div class="work-main">
+            <h3>UniCabinet AI</h3>
+            <p>Secure institutional knowledge platform — on-premise RAG, six-tier access control, 100% data residency.</p>
+            <p class="work-stack">Python · FastAPI · Qdrant · MinIO · Next.js</p>
+          </div>
+          <div class="work-links">
+            <a href="https://unicabinet-ai.onrender.com" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-row reveal">
+          <span class="work-year">2026</span>
+          <div class="work-main">
+            <h3>Proposal Generator</h3>
+            <p>Grant &amp; publication drafting through a state-machine pipeline with pooled multi-model LLM routing and DOCX export.</p>
+            <p class="work-stack">FastAPI · Next.js · pandas · NVIDIA NIM</p>
+          </div>
+          <div class="work-links">
+            <a href="https://proposal-gen-umber.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-row reveal">
+          <span class="work-year">2026</span>
+          <div class="work-main">
+            <h3>NFL Big Data Bowl 2027</h3>
+            <p>Physics-first analysis of 10&nbsp;Hz combine tracking — the stopwatch is nearly blind to turning skill (r&nbsp;=&nbsp;−0.04, n&nbsp;=&nbsp;302).</p>
+            <p class="work-stack">Python · pandas · NumPy · Kaggle Notebooks</p>
+          </div>
+          <div class="work-links">
+            <a href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2027" target="_blank" rel="noopener">Competition <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-row reveal">
+          <span class="work-year">2025</span>
+          <div class="work-main">
+            <h3>SwiftChat</h3>
+            <p>Real-time messaging with AI-generated replies and a focus mode that filters conversation noise.</p>
+            <p class="work-stack">Next.js · TypeScript · Genkit · Firebase</p>
+          </div>
+          <div class="work-links">
+            <a href="https://swift-chat-kappa.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/johnleshan/SwiftChat" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-row reveal">
+          <span class="work-year">2025</span>
+          <div class="work-main">
+            <h3>Warehouse Management</h3>
+            <p>AI warehouse control tower — burn-rate analysis, reorder points and stockout forecasting.</p>
+            <p class="work-stack">Next.js · TypeScript · shadcn/ui · MongoDB</p>
+          </div>
+          <div class="work-links">
+            <a href="https://warehouse-management-zeta.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/johnleshan/Warehouse-Management" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-row reveal">
+          <span class="work-year">2024</span>
+          <div class="work-main">
+            <h3>Plagiarism Detector</h3>
+            <p>Semantic similarity tool that catches paraphrasing, not just copy-paste, across 100+ languages.</p>
+            <p class="work-stack">Python · Sentence Transformers · PyTorch</p>
+          </div>
+          <div class="work-links">
+            <a href="https://github.com/johnleshan/Plagiarism-Detector-Using-Sentence-Transformers" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <a class="more-link reveal" href="https://github.com/johnleshan?tab=repositories" target="_blank" rel="noopener">
+        More experiments on GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <h2>Experience</h2>
+        <p class="section-sub">Where the habits came from.</p>
+      </div>
+      <div class="xp">
+        <div class="xp-row reveal">
+          <span class="xp-when">2024 · Jun–Aug</span>
+          <div>
+            <h3>ICT Attachee — Narok County Referral Hospital</h3>
+            <p>Kept hospital systems and networks alive: −30% downtime, +40% network speed, HMIS rollout, access controls and backups protecting health data.</p>
+          </div>
+        </div>
+        <div class="xp-row reveal">
+          <span class="xp-when">2023 → now</span>
+          <div>
+            <h3>Head of Web Development — GDSC, Maasai Mara University</h3>
+            <p>Mentored 100+ students through workshops and code reviews; co-built the club's website; set the foundations for the devs who came after.</p>
+          </div>
+        </div>
+        <div class="xp-row reveal">
+          <span class="xp-when">2024 → now</span>
+          <div>
+            <h3>Founder &amp; Community Lead — Youth Digital Skills Society</h3>
+            <p>Boot camps and job-readiness training for local youth; volunteer mentorship for 50+ aspiring programmers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EVIDENCE ================= -->
+    <section class="section" id="evidence">
+      <div class="section-head reveal">
+        <h2>Evidence</h2>
+        <p class="section-sub">Numbers from competitions and institutions, reported the way they were earned.</p>
+      </div>
+      <div class="ledger reveal" role="table" aria-label="Competition and recognition results">
+        <div class="ledger-row ledger-head" role="row">
+          <span role="columnheader">year</span>
+          <span role="columnheader">challenge</span>
+          <span role="columnheader">result</span>
+        </div>
+        <div class="ledger-row" role="row">
+          <span class="mono" role="cell">2026</span>
+          <span role="cell">CubeSat Hackathon — onboard image triage for a 6U CubeSat</span>
+          <span class="metric" role="cell">0.998 priority recall · F1 0.9976</span>
+        </div>
+        <div class="ledger-row" role="row">
+          <span class="mono" role="cell">2026</span>
+          <span role="cell">Hack4Dev DSRH — building age from satellite imagery</span>
+          <span class="metric" role="cell">0.763 macro-F1 @ 200 labels (baseline 0.615)</span>
+        </div>
+        <div class="ledger-row" role="row">
+          <span class="mono" role="cell">2026</span>
+          <span role="cell">NFL Big Data Bowl — combine tracking physics</span>
+          <span class="metric" role="cell">98.9% COD segmentation · r = −0.04</span>
+        </div>
+        <div class="ledger-row" role="row">
+          <span class="mono" role="cell">2025</span>
+          <span role="cell">Zindi Skills2Job — job-skills prediction</span>
+          <span class="metric" role="cell">15th of 6,500</span>
+        </div>
+        <div class="ledger-row" role="row">
+          <span class="mono" role="cell">2026</span>
+          <span role="cell">UniCabinet AI — Kenya Copyright Board / STRI Showcase</span>
+          <span class="metric" role="cell">Reg. RZ94525</span>
+        </div>
+        <div class="ledger-row" role="row">
+          <span class="mono" role="cell">2026</span>
+          <span role="cell">AfriMaintain AI — MMU Industry Day</span>
+          <span class="metric" role="cell">Standout innovation · industry pilot interest</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STACK ================= -->
+    <section class="section" id="stack">
+      <div class="section-head reveal">
+        <h2>Stack</h2>
+        <p class="section-sub">What I reach for, grouped by the job it does.</p>
+      </div>
+      <div class="stack-grid reveal">
+        <div class="stack-group"><h3>Languages</h3>
+          <ul><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>PHP</li><li>SQL</li><li>Kotlin</li><li>Rust (basic)</li></ul>
+        </div>
+        <div class="stack-group"><h3>Frontend</h3>
+          <ul><li>React</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Astro</li></ul>
+        </div>
+        <div class="stack-group"><h3>Backend &amp; data</h3>
+          <ul><li>Node.js</li><li>Express</li><li>FastAPI</li><li>Django</li><li>PostgreSQL</li><li>Supabase</li><li>MongoDB</li></ul>
+        </div>
+        <div class="stack-group"><h3>AI / ML</h3>
+          <ul><li>PyTorch</li><li>Sentence Transformers</li><li>XGBoost</li><li>scikit-learn</li><li>pandas</li><li>Qdrant</li><li>Groq</li><li>Gemini</li></ul>
+        </div>
+        <div class="stack-group"><h3>Automation &amp; infra</h3>
+          <ul><li>UiPath Studio</li><li>Playwright</li><li>Docker</li><li>GitHub Actions</li><li>Twilio</li><li>Africa's Talking</li><li>Vercel</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="reveal">
+        <p class="eyebrow">next step</p>
+        <h2 class="contact-line">Have something ambitious in AI, fintech or automation? My inbox is open.</h2>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:johnkoolleshan@gmail.com">Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/john-leshan-045866352/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/johnleshan" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="assets/John-Leshan-CV.pdf" download>Download CV</a>
+        </div>
+        <p class="contact-meta mono">Nairobi time · EAT (UTC+3) · replies within a day</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> John Leshan</span>
+    <span class="mono">evidence over hype</span>
+    <a href="https://github.com/johnleshan/johnleshan.github.io" target="_blank" rel="noopener">source ↗</a>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
 </html>

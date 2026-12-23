@@ -1,43 +1,12 @@
 # johnleshan.github.io
 
-## Automated Testing
+Personal portfolio of **John Leshan** — software engineer building AI products, full-stack platforms and automation in Kenya.
 
-This project includes a basic DOM test suite in `script.test.js` to verify core functionality of the portfolio website.
+Live at <https://johnleshan.github.io>
 
-### What is tested
+- Static site: semantic HTML + modern CSS + a little vanilla JS (no build step, no framework)
+- Sections: selected work (live links), experience, an evidence ledger of competition results, stack, contact
+- Design system: Bricolage Grotesque / Public Sans / IBM Plex Mono on an ink-navy canvas with cyan → violet accents
+- Accessible: keyboard focus styles, skip link, reduced-motion respected, responsive to 360px
 
-- Navigation links point to valid sections.
-- Theme toggle (light/dark mode) works correctly.
-- Responsive design (mobile toggle visibility).
-- Layout sections are present.
-- Forms (if any) are valid.
-- Social profile links are present.
-- Project buttons have click handlers.
-- Footer links point to valid sections.
-- All images have `alt` attributes for accessibility.
-
-### How to run the tests
-
-1. Ensure `script.test.js` is present in the project folder.
-2. Add the following line to your `index.html` (for testing only):
-   ```html
-   <script src="script.test.js"></script>
-   ```
-3. Open the website in your browser.
-4. Open the browser console (F12 or Ctrl+Shift+I) to view test results.
-
-**Note:** Remove the test script from production before deploying.
-
-### Example Output
-
-```
-Testing navigation links: PASS
-Testing theme toggle: PASS
-Testing responsive toggle: PASS
-Testing layout sections: PASS
-Testing forms: PASS
-Testing social links: PASS
-Testing project buttons: PASS
-Testing footer links: PASS
-Testing images alt attributes: PASS
-```
+The `assets/John-Leshan-CV.pdf` is the current CV served by the "Download CV" buttons.
