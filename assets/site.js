@@ -65,14 +65,15 @@
         set_status("All three fields are needed — name, email and message.", false);
         return;
       }
-      data._subject = "Portfolio: " + data.name;
-      data._template = "table";
-      data._captcha = "false";
+      data.access_key = "0469a63b-c885-43c4-9aca-34be8c8cea53";
+      data.subject = "Portfolio: " + data.name;
+      data.from_name = data.name + " (via johnleshan.github.io)";
+      data.replyto = data.email;
       submitBtn.disabled = true;
       var original = submitBtn.textContent;
       submitBtn.textContent = "Sending\u2026";
       set_status("Sending\u2026", true);
-      fetch("https://formsubmit.co/ajax/johnkoolleshan@gmail.com", {
+      fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(data)
